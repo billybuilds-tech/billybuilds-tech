@@ -2,7 +2,7 @@
 
 **Building software that solves real problems in Tanzania 🇹🇿**
 
-I'm a final-year **BSc Information Technology** student at the **Institute of Finance Management (IFM)**, Dar es Salaam,
+I'm an Information Technology graduate (**BSc Information Technology**, **Institute of Finance Management (IFM)**, Dar es Salaam)
 and a **Cisco Certified Network Associate (CCNA)**.
 I build full-stack web systems, with a focus on healthcare and public services, and I understand the networks they run on.
 
@@ -24,8 +24,9 @@ I build full-stack web systems, with a focus on healthcare and public services, 
 - **Security:** bcrypt password hashing, JWT sessions, role-based access control
 - **Testing:** automated unit and API tests, load testing
 
-## 🎓 Certifications
+## 🎓 Education & certifications
 
+- **BSc Information Technology** — Institute of Finance Management (IFM), Dar es Salaam · 2026
 - **Cisco Certified Network Associate (CCNA)** — Cisco
 
 ## 🚀 Featured project — Online Blood Banking System
@@ -42,7 +43,7 @@ A web platform that connects blood **donors, recipients, blood banks and a Blood
 
 **Stack:** React 19 · Node.js / Express · MySQL · JWT · Server-Sent Events
 
-> The code is private while the project is being assessed — a demo is available on request.
+📂 [Source code](https://github.com/billybuilds-tech/online-blood-banking-system) · a live demo is available on request.
 
 ## 📫 Get in touch
 
