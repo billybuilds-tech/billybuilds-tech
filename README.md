@@ -69,4 +69,5 @@ A web platform that connects blood **donors, recipients, blood banks and a Blood
 ## 📫 Get in touch
 
 - 🌐 [wekaorder.billybuilds.co.tz](https://wekaorder.billybuilds.co.tz)
+- 💼 info@billybuilds.co.tz (business)
 - ✉️ billypatrick159@icloud.com
