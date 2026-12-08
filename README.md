@@ -1,12 +1,11 @@
-# Hi, I'm Billy Patrick 👋
+# Hi, I'm Billy Patrick
 
-**Building software that solves real problems in Tanzania 🇹🇿**
+I build full-stack web apps in Tanzania, mostly for small businesses, healthcare and public services.
+I finished my BSc in Information Technology at the Institute of Finance Management (IFM) in Dar es Salaam
+in 2026. I'm also a Cisco Certified Network Associate, which helps me understand the networks these
+systems run on.
 
-I'm an Information Technology graduate (**BSc Information Technology**, **Institute of Finance Management (IFM)**, Dar es Salaam)
-and a **Cisco Certified Network Associate (CCNA)**.
-I build full-stack web systems for small businesses, healthcare and public services, and I understand the networks they run on.
-
-## 🛠️ Tech I work with
+## Tech I work with
 
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
 ![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
@@ -17,57 +16,58 @@ I build full-stack web systems for small businesses, healthcare and public servi
 ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
 ![Cisco CCNA](https://img.shields.io/badge/Cisco_CCNA-1BA0D7?style=for-the-badge&logo=cisco&logoColor=white)
 
-- **Frontend:** React, React Router, responsive layouts, English & Swahili interfaces
-- **Backend:** Node.js, Express, REST APIs, real-time updates with Server-Sent Events
-- **Databases:** MySQL / MariaDB — schema design, transactions, row locking
-- **Networking (CCNA):** TCP/IP, IPv4/IPv6 addressing and subnetting, VLANs, routing and switching, network security basics
-- **Security:** bcrypt password hashing, JWT sessions, role-based access control
-- **Testing:** automated unit and API tests, load testing
+- Frontend: React and React Router, responsive layouts, interfaces in English and Swahili
+- Backend: Node.js and Express, REST APIs, live updates with Server-Sent Events
+- Databases: MySQL and MariaDB, including schema design, transactions and row locking
+- Networking (CCNA): TCP/IP, IPv4 and IPv6 addressing and subnetting, VLANs, routing and switching, basic network security
+- Security: bcrypt password hashing, JWT sessions, role-based access control
+- Testing: automated unit and API tests, load testing
 
-## 🎓 Education & certifications
+## Education and certifications
 
-- **BSc Information Technology** — Institute of Finance Management (IFM), Dar es Salaam · 2026
-- **Cisco Certified Network Associate (CCNA)** — Cisco
+- BSc Information Technology, Institute of Finance Management (IFM), Dar es Salaam, 2026
+- Cisco Certified Network Associate (CCNA)
 
-## 🛒 Featured project — WekaOrder
+## WekaOrder
 
-An online ordering platform for small businesses in Tanzania, live at
-**[wekaorder.billybuilds.co.tz](https://wekaorder.billybuilds.co.tz)**.
-A seller opens a shop in about a minute and shares one link or a QR poster. Customers order from their phone
-without installing an app or creating an account, and the order lands in the seller's dashboard.
+WekaOrder is an online ordering platform for small businesses in Tanzania, live at
+[wekaorder.billybuilds.co.tz](https://wekaorder.billybuilds.co.tz). A seller opens a shop in about a
+minute and shares one link or a QR poster. Customers order from their phone without installing an app
+or making an account, and the order shows up in the seller's dashboard.
 
 ![WekaOrder screens: shop page, guest checkout, seller dashboard and an order with its WhatsApp message](assets/wekaorder-app.jpg)
 
-- 🏪 A shop page for every seller: products with photos, variants, stock and delivery areas
-- 🛍️ Guest checkout with pickup or delivery; customers pay the seller directly by mobile money
-- 🔔 Push notifications for new orders, and WhatsApp status messages written for the seller to send
-- 🏷️ Discount codes, each with its own share link
-- 🤖 AI msaidizi turns a customer's WhatsApp message into a draft order for the seller to check
-- 📊 Sales reports (PDF and CSV), a customer list and shop visit stats
-- 📲 Installs on the phone like an app (PWA) · 🇹🇿 Swahili interface
+- Every seller gets a shop page with product photos, variants, stock and delivery areas.
+- Customers check out as guests, choose pickup or delivery, and pay the seller directly by mobile money.
+- Sellers get a push notification for each new order, and WhatsApp status messages ready to send.
+- Sellers can make discount codes, each with its own share link.
+- AI msaidizi reads a customer's WhatsApp message and turns it into a draft order for the seller to check.
+- There are sales reports in PDF and CSV, a customer list and shop visit stats.
+- It installs on a phone like an app (PWA), and the interface is in Swahili.
 
-**Stack:** React 19 · Node.js / Express · MySQL · PWA with Web Push
+Built with React 19, Node.js and Express, MySQL, and a PWA with Web Push.
 
-> The source code is private. The app itself is live, and free for sellers for now.
+The source code is private. The app is live, and it is free for sellers for now.
 
-## 🩸 Featured project — Online Blood Banking System
+## Online Blood Banking System
 
-A web platform that connects blood **donors, recipients, blood banks and a Blood Bank Manager** across Tanzania
-(Final Year Project, IFM 2025/2026).
+My final year project at IFM (2025/2026). It connects blood donors, recipients, blood banks and a
+Blood Bank Manager across Tanzania.
 
-- 🩸 Live blood stock across banks, with ABO/Rh compatibility search
-- 🏥 Donor health screening, deferrals and blood-group confirmation by the blood bank
-- 📣 Urgent appeals that reach only the donors who can donate today
-- 🔄 Inter-bank transfers inside database transactions, so units are never lost or counted twice
-- 🔔 Real-time notifications · 🇹🇿 English and Swahili
-- ✅ 21 unit tests, 40 API tests, load-tested with 25 concurrent users
+- It shows live blood stock across banks, with a search by ABO/Rh compatibility.
+- The blood bank screens donors' health, records deferrals and confirms each donor's blood group.
+- An urgent appeal reaches only the donors who can donate that day.
+- Transfers between banks run inside database transactions, so a unit is never lost or counted twice.
+- Notifications arrive in real time, and the app works in English and Swahili.
+- It has 21 unit tests and 40 API tests, and I load tested it with 25 concurrent users.
 
-**Stack:** React 19 · Node.js / Express · MySQL · JWT · Server-Sent Events
+Built with React 19, Node.js and Express, MySQL, JWT and Server-Sent Events.
 
-📂 [Source code](https://github.com/billybuilds-tech/online-blood-banking-system) · a live demo is available on request.
+The [source code](https://github.com/billybuilds-tech/online-blood-banking-system) is public. I can show
+a live demo on request.
 
-## 📫 Get in touch
+## Contact
 
-- 🌐 [wekaorder.billybuilds.co.tz](https://wekaorder.billybuilds.co.tz)
-- 💼 info@billybuilds.co.tz (business)
-- ✉️ billypatrick159@icloud.com
+- Website: [wekaorder.billybuilds.co.tz](https://wekaorder.billybuilds.co.tz)
+- Business email: info@billybuilds.co.tz
+- Email: billypatrick159@icloud.com
