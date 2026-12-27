@@ -55,6 +55,9 @@ Barazani is a web app where people outside Tanzania book live Swahili lessons wi
 and take them in a video room on the same site. It is a portfolio project, so the tutors are invented
 and all payments use demo money.
 
+[Try the demo](https://billybuilds-tech.github.io/barazani-demo/). It runs in your browser without a server, so the other
+person in the lesson is a script.
+
 ![Barazani front page: tutors sit on a bench with their names and prices, beside a door showing 16:00 in London and 19:00 in Dar es Salaam](assets/barazani-front-page.png)
 
 - Move the time on the front page and the tutors who are free then sit down on the bench.
@@ -63,7 +66,7 @@ and all payments use demo money.
 - The price is held until a day after the lesson. Then the tutor is paid, unless the learner reports a problem first. If the tutor never came, the learner gets it back.
 - In the room they talk over video, share a screen, chat and write down new words, which the learner keeps.
 - The interface is in English and Swahili.
-- It has 92 automated tests. One opens two browsers and runs a whole lesson between them.
+- It has 106 automated tests. One opens two browsers and runs a whole lesson between them.
 
 ![Barazani lesson room: the tutor, drawn because the camera is off, and a list of words from the lesson with their meanings](assets/barazani-lesson-room.png)
 
