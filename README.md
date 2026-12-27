@@ -60,10 +60,10 @@ and all payments use demo money.
 - Move the time on the front page and the tutors who are free then sit down on the bench.
 - Every time is shown on both people's clocks, and also the way Swahili speakers count the hours.
 - Two learners can't book the same hour. The database refuses it, even when both press the button at once.
-- The price is held until the lesson ends. Then the tutor is paid, or the learner gets it back if the tutor never came.
+- The price is held until a day after the lesson. Then the tutor is paid, unless the learner reports a problem first. If the tutor never came, the learner gets it back.
 - In the room they talk over video, share a screen, chat and write down new words, which the learner keeps.
 - The interface is in English and Swahili.
-- It has 73 automated tests. One opens two browsers and runs a whole lesson between them.
+- It has 78 automated tests. One opens two browsers and runs a whole lesson between them.
 
 ![Barazani lesson room: the tutor, drawn because the camera is off, and a list of words from the lesson with their meanings](assets/barazani-lesson-room.png)
 
