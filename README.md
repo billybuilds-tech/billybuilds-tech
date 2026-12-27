@@ -63,7 +63,7 @@ and all payments use demo money.
 - The price is held until the lesson ends. Then the tutor is paid, or the learner gets it back if the tutor never came.
 - In the room they talk over video, share a screen, chat and write down new words, which the learner keeps.
 - The interface is in English and Swahili.
-- It has 63 automated tests. One opens two browsers and runs a whole lesson between them.
+- It has 73 automated tests. One opens two browsers and runs a whole lesson between them.
 
 ![Barazani lesson room: the tutor, drawn because the camera is off, and a list of words from the lesson with their meanings](assets/barazani-lesson-room.png)
 
