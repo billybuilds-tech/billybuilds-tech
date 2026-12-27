@@ -49,6 +49,28 @@ Built with React 19, Node.js and Express, MySQL, and a PWA with Web Push.
 
 The source code is private. The app is live, and it is free for sellers for now.
 
+## Barazani
+
+Barazani is a web app where people outside Tanzania book live Swahili lessons with tutors in Tanzania,
+and take them in a video room on the same site. It is a portfolio project, so the tutors are invented
+and all payments use demo money.
+
+![Barazani front page: tutors sit on a bench with their names and prices, beside a door showing 16:00 in London and 19:00 in Dar es Salaam](assets/barazani-front-page.png)
+
+- Move the time on the front page and the tutors who are free then sit down on the bench.
+- Every time is shown on both people's clocks, and also the way Swahili speakers count the hours.
+- Two learners can't book the same hour. The database refuses it, even when both press the button at once.
+- The price is held until the lesson ends. Then the tutor is paid, or the learner gets it back if the tutor never came.
+- In the room they talk over video, share a screen, chat and write down new words, which the learner keeps.
+- The interface is in English and Swahili.
+- It has 63 automated tests. One opens two browsers and runs a whole lesson between them.
+
+![Barazani lesson room: the tutor, drawn because the camera is off, and a list of words from the lesson with their meanings](assets/barazani-lesson-room.png)
+
+Built with React, TypeScript, Node.js with Hono, PostgreSQL, WebSockets and WebRTC.
+
+The source code is private. If you would like to read it, email me and I will give you access.
+
 ## Online Blood Banking System
 
 My final year project at IFM (2025/2026). It connects blood donors, recipients, blood banks and a
